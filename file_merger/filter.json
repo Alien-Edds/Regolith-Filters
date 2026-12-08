@@ -1,0 +1,9 @@
+{
+    "description": "Merge json and lang files together via matching folders.",
+    "filters": [
+        {
+            "runWith": "nodejs",
+            "script": "index.js"
+        }
+    ]
+}
