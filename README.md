@@ -84,5 +84,6 @@ Then, put lang files in that folder, or in another folder in that folder.
 
 ### File Merger
 - this one was ai generated. I'm pretty sure it learned off of my lang_merger and addon_packer.
+
 This filter lets you merge json and lang files together via adding a folder in the 
 same directory as the main file and dropping files you want to merge in that folder.
